@@ -1,5 +1,7 @@
 # playwright-cli
 
+[日本語版はこちら](./README_ja.md)
+
 Playwright CLI with SKILLS
 
 ### Playwright CLI vs Playwright MCP
